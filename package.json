@@ -4,7 +4,7 @@
   "type": "module",
   "private": true,
   "description": "本地通知 + 计划自动审批插件（版权：luosedebai）：提示音、系统通知、邮件通知、计划模式自动批准，以及任务完成后的倒计时睡眠。",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": [
     "dsh",
     "dsh-plugin",
