@@ -1,6 +1,6 @@
 # luo-dsh002-notify
 
-> 版权：luosedebai · 本地定制插件 · MIT
+> 作者：luosedebai（51%）· DeepSeek（49%）· 本地定制插件 · MIT
 
 DSH 桌面版的自动化插件：计划模式免确认、出错自动续跑、任务完成后倒计时睡眠，外加提示音、系统通知、邮件通知三类提醒。
 
