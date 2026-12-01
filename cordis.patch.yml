@@ -1,0 +1,4 @@
+- insert:
+    - id: luo-dsh002-notify
+      name: luo-dsh002-notify
+      config: {}

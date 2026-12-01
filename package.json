@@ -1,0 +1,41 @@
+{
+  "name": "luo-dsh002-notify",
+  "version": "1.1.0",
+  "type": "module",
+  "private": true,
+  "description": "本地通知 + 计划自动审批插件（版权：luosedebai）：提示音、系统通知、邮件通知、计划模式自动批准，以及任务完成后的倒计时睡眠。",
+  "license": "UNLICENSED",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "notify",
+    "sound",
+    "email",
+    "local"
+  ],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "lib"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "author": "luosedebai"
+}
